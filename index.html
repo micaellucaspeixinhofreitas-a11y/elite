@@ -349,6 +349,11 @@ ul{list-style:none}
 /* ===== v3: organização no padrão da referência ===== */
 .vista[hidden]{display:none!important}
 .hero{overflow:hidden}
+/* botão Orçamento do topo: só contorno */
+.header .btn--orc{background:transparent!important;color:var(--off)!important;border:1px solid rgba(246,244,240,.75);transition:background-color .25s,color .25s,border-color .25s}
+.header .btn--orc:hover{background:var(--off)!important;color:var(--preto)!important;border-color:var(--off)}
+.header.is-scrolled .btn--orc,.header.menu-aberto .btn--orc{color:var(--preto)!important;border-color:var(--preto)}
+.header.is-scrolled .btn--orc:hover,.header.menu-aberto .btn--orc:hover{background:var(--preto)!important;color:var(--off)!important}
 .rodape__base{align-items:center}
 .criado{display:inline-flex;align-items:center;gap:10px;color:var(--cinza);transition:color .25s}
 .criado img{height:38px;width:auto;opacity:.85;transition:opacity .25s,transform .3s var(--ease)}
@@ -361,8 +366,7 @@ html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
 #pre.sai{opacity:1!important;transform:translateY(-100%)}
 .pre__in{display:flex;flex-direction:column;align-items:center;gap:12px;transition:opacity .4s,transform .6s var(--ease)}
 #pre.sai .pre__in{opacity:0;transform:translateY(-30px)}
-#pre .pre__mono{width:auto;height:88px;opacity:0;clip-path:inset(100% 0 0 0);animation:preMono 1s var(--ease) .1s forwards}
-@keyframes preMono{to{opacity:1;clip-path:inset(0 0 0 0)}}
+#pre .pre__mono{width:auto;height:88px;opacity:0;animation:aparece .9s ease .1s forwards}
 .pre__nome{font-family:var(--serif);text-transform:uppercase;letter-spacing:.5em;margin-right:-.5em;font-size:22px;color:var(--off);margin-top:6px;opacity:0;animation:aparece .8s var(--ease) .5s forwards}
 .pre__sub{font-size:11px;letter-spacing:.3em;margin-right:-.3em;text-transform:uppercase;color:var(--dourado);opacity:0;animation:aparece .8s var(--ease) .7s forwards}
 #pre .pre__barra{position:relative;left:auto;bottom:auto;margin:16px 0 0;display:block;width:140px;height:1px;background:rgba(246,244,240,.15);overflow:hidden}
