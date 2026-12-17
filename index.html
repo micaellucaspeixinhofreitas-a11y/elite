@@ -349,6 +349,25 @@ ul{list-style:none}
 /* ===== v3: organização no padrão da referência ===== */
 .vista[hidden]{display:none!important}
 .hero{overflow:hidden}
+/* linha do processo: aros finos no estilo da referência */
+.linha{padding-top:64px}
+.linha::before,.linha::after{top:17px}
+.linha::before{background:rgba(13,13,13,.16);height:1px}
+.linha::after{height:1px;top:17px;background:linear-gradient(90deg,rgba(198,167,123,.5),var(--dourado))}
+.linha li::before{top:-64px;left:0;width:34px;height:34px;border-radius:50%;border:1px solid rgba(13,13,13,.22);
+ background:radial-gradient(circle,rgba(13,13,13,.22) 0 3.5px,transparent 4px),var(--bege-claro);transform:none;
+ transition:border-color .5s var(--ease),background .5s var(--ease),box-shadow .6s var(--ease)}
+.linha li.on::before{transform:none;border-color:var(--dourado);
+ background:radial-gradient(circle,var(--dourado) 0 4.5px,transparent 5px),var(--bege-claro);box-shadow:0 0 0 6px rgba(198,167,123,.10),0 0 18px rgba(198,167,123,.25)}
+@media(max-width:960px){
+ .linha{padding:0 0 0 64px}
+ .linha::before,.linha::after{left:17px;top:0;bottom:0;width:1px;height:auto}
+ .linha::after{background:linear-gradient(180deg,rgba(198,167,123,.5),var(--dourado))}
+ .linha li::before{top:-9px;left:-64px}
+}
+.g-ico{display:inline-block;width:16px;height:16px;vertical-align:-2px;margin-right:8px}
+.nota-google{display:flex;align-items:flex-start}.nota-google .g-ico{flex:none;margin-top:.32em}
+.hero__dados .g-ico{width:15px;height:15px;margin:0 8px 0 0;vertical-align:-1px}
 /* botão Orçamento do topo: só contorno */
 .header .btn--orc{background:transparent!important;color:var(--off)!important;border:1px solid rgba(246,244,240,.75);transition:background-color .25s,color .25s,border-color .25s}
 .header .btn--orc:hover{background:var(--off)!important;color:var(--preto)!important;border-color:var(--off)}
